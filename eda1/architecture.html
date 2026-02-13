@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture Diagram</title>
+</head>
+
+<body>
+    <pre class="mermaid">
+flowchart TD
+    %% Define styles
+    classDef script fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef storage fill:#ff9,stroke:#333,stroke-width:2px;
+    classDef process fill:#9cf,stroke:#333,stroke-width:2px;
+    classDef viz fill:#9f9,stroke:#333,stroke-width:2px;
+
+    %% Nodes
+    A["Data Generation<br>generate_data.py"]:::script
+    B[("CSV Dataset Storage<br>food_delivery_data.csv")]:::storage
+    C["Data Preprocessing<br>(pandas, numpy)"]:::process
+    D["EDA & KPI Computation<br>eda_analysis.py"]:::process
+    E["Visualization<br>(Plotly / Streamlit Charts)"]:::viz
+    F["Interactive Streamlit Dashboard<br>app.py"]:::viz
+
+    %% Connections
+    A -->|Generates synthetic data| B
+    B -->|Raw Data| C
+    C -->|Cleaned DataFrame| D
+    D -->|Metrics & Insights| E
+    E -->|Plots & Tables| F
+    
+    %% Implicit dependencies
+    D -.->|Used by| F
+    </pre>
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: true });
+    </script>
+</body>
+
+</html>

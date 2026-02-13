@@ -1,0 +1,27 @@
+--- Key Insights ---
+Average Delivery Time: 47.17 minutes
+Peak Ordering Hour: 18:00
+
+Fastest Restaurants:
+Restaurant Name
+McDonalds    44.564103
+Starbucks    45.955882
+Pizza Hut    46.819549
+
+Slowest Restaurants:
+Restaurant Name
+Burger King    47.672414
+KFC            47.774648
+Taco Bell      49.654545
+
+Restaurant Performance:
+                 Total Orders  Avg Delivery Time  Avg Order Value  Avg Rating
+Restaurant Name                                                              
+Burger King               116          47.672414        55.364828    3.785662
+Dominos                   123          47.658537        57.685122    3.661765
+KFC                       142          47.774648        51.490915    3.719273
+McDonalds                 117          44.564103        54.378376    3.883736
+Pizza Hut                 133          46.819549        52.840150    3.709443
+Starbucks                 136          45.955882        56.273382    3.697319
+Subway                    123          47.479675        55.057642    3.815567
+Taco Bell                 110          49.654545        58.576364    3.655789
